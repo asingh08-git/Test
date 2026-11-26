@@ -16,3 +16,5 @@ print ("variable Salary is of type:", type(Salary))
 print ("variable reality is of type:", type(reality))
 
 print ("So basically relaity is about to hit for now it's " + str(reality) )
+
+print ('My name is' + Name)
